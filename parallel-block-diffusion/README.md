@@ -1,9 +1,7 @@
 # Parallel Block Diffusion for Language Modeling
 
 **Tia Kashyap, Shreya Jangada, Mihir Pamnani, Yongjoo Park**
-CS STARS Research Scholars · Poster, December 2026
-
-![Poster](poster.png)
+CS STARS Research Scholars · Poster, April 2025
 
 ## Summary
 
