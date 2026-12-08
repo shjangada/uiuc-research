@@ -7,7 +7,7 @@ Shreya Jangada · Forward Data Lab, University of Illinois Urbana-Champaign · A
   
 ## Overview
  
-Researchers rarely search with keywords alone. A request like *"recent EMNLP papers about RAG evaluation"* combines a topic, a venue, a time window and an idea of what counts as relevant. AIRA is a retrieval-augmented generation system for finding, comparing and synthesizing scientific literature. Its central design choice is to make the system's interpretation of each request explicit, inspectable and editable.
+AIRA is a retrieval-augmented generation system for finding, comparing and synthesizing scientific literature. Its central design choice is to make the system's interpretation of each request explicit, inspectable and editable.
  
 ## System
  
